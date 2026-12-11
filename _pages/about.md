@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: right
-  image: publication_preview/personal.jpg
+  image: publication_preview/sydney_neurips2026.jpg
   image_circular: false # crops the image to make it circular
   address: >
     <p>MBZUAI, Abu Dhabi, UAE</p>
