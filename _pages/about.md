@@ -9,7 +9,7 @@ profile:
   image: publication_preview/sydney_neurips2026.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p>MBZUAI, Abu Dhabi, UAE</p>
+    <p>NeurIPS 2026, Sydney, Australia</p>
 
 
 news: true  # includes a list of news items
